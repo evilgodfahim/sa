@@ -5,27 +5,14 @@
     <link>https://www.scientificamerican.com/latest-issue/</link>
     <description>Latest articles from Scientific American magazine</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:29:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:29:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
-
-    <item>
-      <title>One in eight new cancers are likely caused by infections—there’s an easy way to protect yourself</title>
-      <link>https://www.scientificamerican.com/article/one-in-eight-new-cancers-are-likely-caused-by-infections-theres-an-easy-way-to-protect-yourself/</link>
-      <description>Many cancers associated with infection are preventable</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Jackie Flynn Mogensen</dc:creator>
-      <author>Jackie Flynn Mogensen</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/one-in-eight-new-cancers-are-likely-caused-by-infections-theres-an-easy-way-to-protect-yourself/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/e56e6644-7807-429c-80d6-d075cae35e49/infections-cancer_graphic_leadImage.png?m=1793585293.149"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/e56e6644-7807-429c-80d6-d075cae35e49/infections-cancer_graphic_leadImage.png?m=1793585293.149" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/e56e6644-7807-429c-80d6-d075cae35e49/infections-cancer_graphic_leadImage.png?m=1793585293.149" type="image/jpeg"/>
-    </item>
 
     <item>
       <title>See the first new species of cat discovered in more than a century—it’s adorable</title>
       <link>https://www.scientificamerican.com/article/see-the-first-new-species-of-cat-discovered-in-more-than-a-century-its-adorable/</link>
       <description>The cat is smaller than a house cat but has the spots of a leopard</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 00:29:38 +0000</pubDate>
       <dc:creator>Mary Randolph</dc:creator>
       <author>Mary Randolph</author>
       <guid isPermaLink="true">https://www.scientificamerican.com/article/see-the-first-new-species-of-cat-discovered-in-more-than-a-century-its-adorable/</guid>
@@ -35,419 +22,289 @@
     </item>
 
     <item>
-      <title>This asteroid was born at the dawn of the solar system</title>
-      <link>https://www.scientificamerican.com/article/this-asteroid-was-born-at-the-dawn-of-the-solar-system/</link>
-      <description>Ryugu might have formed in the very first generation of planetary building blocks</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Jacek Krywko</dc:creator>
-      <author>Jacek Krywko</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/this-asteroid-was-born-at-the-dawn-of-the-solar-system/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/352fca31-3c64-4f47-9660-dc03e270bd96/saw1226_0127Adva04.jpg?m=1793586666.039"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/352fca31-3c64-4f47-9660-dc03e270bd96/saw1226_0127Adva04.jpg?m=1793586666.039" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/352fca31-3c64-4f47-9660-dc03e270bd96/saw1226_0127Adva04.jpg?m=1793586666.039" type="image/jpeg"/>
+      <title>Extraordinary missions in science</title>
+      <link>https://www.scientificamerican.com/article/extraordinary-missions-in-science/</link>
+      <description>These were the biggest science stories of 2026&amp;mdash;from AI&amp;rsquo;s upending of math to the true cause of heart disease</description>
+      <pubDate>Wed, 02 Dec 2026 00:29:38 +0000</pubDate>
+      <dc:creator>Andrea Gawrylewski</dc:creator>
+      <author>Andrea Gawrylewski</author>
+      <guid isPermaLink="true">https://www.scientificamerican.com/article/extraordinary-missions-in-science/</guid>
+      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/a8feeb4a-1f7e-488c-a78c-61bc6e546843/osq426-FromTheEditor-IssueCover.jpg?m=1794595624.012"/>
+      <media:content url="https://static.scientificamerican.com/dam/asset/a8feeb4a-1f7e-488c-a78c-61bc6e546843/osq426-FromTheEditor-IssueCover.jpg?m=1794595624.012" medium="image"/>
+      <enclosure url="https://static.scientificamerican.com/dam/asset/a8feeb4a-1f7e-488c-a78c-61bc6e546843/osq426-FromTheEditor-IssueCover.jpg?m=1794595624.012" type="image/jpeg"/>
     </item>
 
     <item>
-      <title>Virtual fruit fly brains can play Doom and trade bitcoin</title>
-      <link>https://www.scientificamerican.com/article/virtual-fruit-fly-brains-can-play-doom-and-trade-bitcoin/</link>
-      <description>Researchers created a new map of the fruit fly brain. Then the Internet found it</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Mary Randolph</dc:creator>
-      <author>Mary Randolph</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/virtual-fruit-fly-brains-can-play-doom-and-trade-bitcoin/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/9214c0f2-f6e7-4a98-b460-61af5f03fc78/saw1226_0127Adva12.jpg?m=1793586315.924"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/9214c0f2-f6e7-4a98-b460-61af5f03fc78/saw1226_0127Adva12.jpg?m=1793586315.924" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/9214c0f2-f6e7-4a98-b460-61af5f03fc78/saw1226_0127Adva12.jpg?m=1793586315.924" type="image/jpeg"/>
+      <title>War pushes Ukraine’s astronomy to the brink</title>
+      <link>https://www.scientificamerican.com/article/war-pushes-ukraines-astronomy-to-the-brink/</link>
+      <description>Russia&amp;rsquo;s war has left many of Ukraine&amp;rsquo;s world-class observatories in ruins&amp;mdash;but the besieged nation&amp;rsquo;s astronomers already have plans to rebuild and recover</description>
+      <pubDate>Wed, 02 Dec 2026 00:29:38 +0000</pubDate>
+      <dc:creator>Paul M. Sutter</dc:creator>
+      <author>Paul M. Sutter</author>
+      <guid isPermaLink="true">https://www.scientificamerican.com/article/war-pushes-ukraines-astronomy-to-the-brink/</guid>
+      <media:thumbnail url="https://static.scientificamerican.com/dam/m/4892d9802db0d0f5/original/GettyImages-1806054948-WEB.jpg?m=1794862100.781"/>
+      <media:content url="https://static.scientificamerican.com/dam/m/4892d9802db0d0f5/original/GettyImages-1806054948-WEB.jpg?m=1794862100.781" medium="image"/>
+      <enclosure url="https://static.scientificamerican.com/dam/m/4892d9802db0d0f5/original/GettyImages-1806054948-WEB.jpg?m=1794862100.781" type="image/jpeg"/>
     </item>
 
     <item>
-      <title>T. rex was as warm-blooded as humans, new study finds</title>
-      <link>https://www.scientificamerican.com/article/t-rex-was-as-warm-blooded-as-humans-new-study-finds/</link>
-      <description>The dinosaurs were once considered reptilian, but the new results suggest we may need to rethink their evolution</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Mary Randolph</dc:creator>
-      <author>Mary Randolph</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/t-rex-was-as-warm-blooded-as-humans-new-study-finds/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/143cd15a-7121-46cf-9ed6-319479b29a3f/thermal-t-rex.jpg?m=1793586931.463"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/143cd15a-7121-46cf-9ed6-319479b29a3f/thermal-t-rex.jpg?m=1793586931.463" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/143cd15a-7121-46cf-9ed6-319479b29a3f/thermal-t-rex.jpg?m=1793586931.463" type="image/jpeg"/>
-    </item>
-
-    <item>
-      <title>Scientists might have discovered what makes AI so effective at chess</title>
-      <link>https://www.scientificamerican.com/article/scientists-might-have-discovered-what-makes-ai-so-effective-at-chess/</link>
-      <description>AI&amp;rsquo;s comfort with complexity could be key to its chess-playing prowess</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Matthew Hutson</dc:creator>
-      <author>Matthew Hutson</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/scientists-might-have-discovered-what-makes-ai-so-effective-at-chess/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/1e99e951-c633-4384-8edb-9267b4a202c9/saw1226_0127Adva06.jpg?m=1793651269.904"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/1e99e951-c633-4384-8edb-9267b4a202c9/saw1226_0127Adva06.jpg?m=1793651269.904" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/1e99e951-c633-4384-8edb-9267b4a202c9/saw1226_0127Adva06.jpg?m=1793651269.904" type="image/jpeg"/>
-    </item>
-
-    <item>
-      <title>Math Puzzle: Slippery slopes</title>
-      <link>https://www.scientificamerican.com/article/math-puzzle-slippery-slopes/</link>
-      <description>Slide down the slippery slopes of this math puzzle</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Emma R. Hasson</dc:creator>
-      <author>Emma R. Hasson</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/math-puzzle-slippery-slopes/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/65abe12d-8e4b-4501-a546-461406e839de/saw1226Adva34_leadImage.png?m=1794499854.33"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/65abe12d-8e4b-4501-a546-461406e839de/saw1226Adva34_leadImage.png?m=1794499854.33" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/65abe12d-8e4b-4501-a546-461406e839de/saw1226Adva34_leadImage.png?m=1794499854.33" type="image/jpeg"/>
-    </item>
-
-    <item>
-      <title>Bursts of ‘pink noise’ during sleep could help your brain clean itself</title>
-      <link>https://www.scientificamerican.com/article/bursts-of-pink-noise-during-sleep-could-help-your-brain-clean-itself/</link>
-      <description>Triggering a flow of the brain&amp;rsquo;s cleaning fluid could lead to better sleep&amp;mdash;and may decrease harmful waste particles</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Alex Music</dc:creator>
-      <author>Alex Music</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/bursts-of-pink-noise-during-sleep-could-help-your-brain-clean-itself/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/90ae4e83-d0ea-4bc6-8750-45eca36867ed/saw1226_0127Adva07.jpg?m=1793637210.36"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/90ae4e83-d0ea-4bc6-8750-45eca36867ed/saw1226_0127Adva07.jpg?m=1793637210.36" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/90ae4e83-d0ea-4bc6-8750-45eca36867ed/saw1226_0127Adva07.jpg?m=1793637210.36" type="image/jpeg"/>
-    </item>
-
-    <item>
-      <title>An endangered pygmy raccoon turned trash into toys—and taught her family how, too</title>
-      <link>https://www.scientificamerican.com/article/an-endangered-pygmy-raccoon-turned-trash-into-toys-and-taught-her-family-how-too/</link>
-      <description>The endangered animals displayed a first in raccoons and their kin</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Isabel Gil</dc:creator>
-      <author>Isabel Gil</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/an-endangered-pygmy-raccoon-turned-trash-into-toys-and-taught-her-family-how-too/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/c2fe8da0-2b52-4889-bfc1-dc13c592fe11/Pygmy-Raccoon-Cozumel-RF.jpg?m=1793636939.492"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/c2fe8da0-2b52-4889-bfc1-dc13c592fe11/Pygmy-Raccoon-Cozumel-RF.jpg?m=1793636939.492" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/c2fe8da0-2b52-4889-bfc1-dc13c592fe11/Pygmy-Raccoon-Cozumel-RF.jpg?m=1793636939.492" type="image/jpeg"/>
-    </item>
-
-    <item>
-      <title>No other animal walks like humans do. Here’s why</title>
-      <link>https://www.scientificamerican.com/article/no-other-animal-walks-like-humans-do-heres-why/</link>
-      <description>Our uniquely human walking style comes with evolutionary benefits&amp;mdash;but also a cost</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Rohini Subrahmanyam</dc:creator>
-      <author>Rohini Subrahmanyam</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/no-other-animal-walks-like-humans-do-heres-why/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/c81ac5da-7f07-4152-afc4-37d8e3f0e947/saw1226_0127Adva09.jpg?m=1793637552.336"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/c81ac5da-7f07-4152-afc4-37d8e3f0e947/saw1226_0127Adva09.jpg?m=1793637552.336" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/c81ac5da-7f07-4152-afc4-37d8e3f0e947/saw1226_0127Adva09.jpg?m=1793637552.336" type="image/jpeg"/>
-    </item>
-
-    <item>
-      <title>Mountain heights across the country are about to change. Gravity is to blame</title>
-      <link>https://www.scientificamerican.com/article/mountain-heights-across-the-country-are-about-to-change-gravity-is-to-blame/</link>
-      <description>A national system that defines where things are across the country will get a complete overhaul</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Katherine Cusumano</dc:creator>
-      <author>Katherine Cusumano</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/mountain-heights-across-the-country-are-about-to-change-gravity-is-to-blame/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/45662038-79e3-4162-957a-018e1b7cbc1c/saw1226_0127Adva32.jpg?m=1793637885.477"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/45662038-79e3-4162-957a-018e1b7cbc1c/saw1226_0127Adva32.jpg?m=1793637885.477" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/45662038-79e3-4162-957a-018e1b7cbc1c/saw1226_0127Adva32.jpg?m=1793637885.477" type="image/jpeg"/>
-    </item>
-
-    <item>
-      <title>Acorns—not deer—can predict a rise in Lyme-spreading ticks</title>
-      <link>https://www.scientificamerican.com/article/acorns-not-deer-can-predict-a-rise-in-lyme-spreading-ticks/</link>
-      <description>Despite deer&amp;rsquo;s essential role in tick reproduction, looking to acorn numbers instead can forecast Lyme disease booms almost two years in advance</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Clarissa Brincat</dc:creator>
-      <author>Clarissa Brincat</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/acorns-not-deer-can-predict-a-rise-in-lyme-spreading-ticks/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/495dfb69-c48d-4db7-b1cc-3b6164a1d4e1/saw-GettyImages-130888795.jpg?m=1793997273.101"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/495dfb69-c48d-4db7-b1cc-3b6164a1d4e1/saw-GettyImages-130888795.jpg?m=1793997273.101" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/495dfb69-c48d-4db7-b1cc-3b6164a1d4e1/saw-GettyImages-130888795.jpg?m=1793997273.101" type="image/jpeg"/>
-    </item>
-
-    <item>
-      <title>Scientists unlock the longevity secrets of 194-year-old Jonathan the giant tortoise</title>
-      <link>https://www.scientificamerican.com/article/scientists-unlock-the-longevity-secrets-of-194-year-old-jonathan-the-giant-tortoise/</link>
-      <description>The secret to Jonathan the tortoise&amp;rsquo;s extreme longevity may be in keeping genes tidy</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Jacek Krywko</dc:creator>
-      <author>Jacek Krywko</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/scientists-unlock-the-longevity-secrets-of-194-year-old-jonathan-the-giant-tortoise/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/98be0e89-a892-4509-9c8d-feff970a31f4/Jonathan-the-Tortoise.jpg?m=1793638500.989"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/98be0e89-a892-4509-9c8d-feff970a31f4/Jonathan-the-Tortoise.jpg?m=1793638500.989" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/98be0e89-a892-4509-9c8d-feff970a31f4/Jonathan-the-Tortoise.jpg?m=1793638500.989" type="image/jpeg"/>
-    </item>
-
-    <item>
-      <title>Why we still need humans in math</title>
-      <link>https://www.scientificamerican.com/article/why-we-still-need-humans-in-math/</link>
-      <description>Mathematicians are calling it a &amp;ldquo;crisis.&amp;rdquo; Our editor thinks the field will survive but only if it changes</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Jeanna Bryner</dc:creator>
-      <author>Jeanna Bryner</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/why-we-still-need-humans-in-math/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/bb5adb4b-bc86-40d6-8563-01e72472fddc/saw1226_0127-FromTheEditor-IssueCover.jpg?m=1793584153.222"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/bb5adb4b-bc86-40d6-8563-01e72472fddc/saw1226_0127-FromTheEditor-IssueCover.jpg?m=1793584153.222" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/bb5adb4b-bc86-40d6-8563-01e72472fddc/saw1226_0127-FromTheEditor-IssueCover.jpg?m=1793584153.222" type="image/jpeg"/>
-    </item>
-
-    <item>
-      <title>Readers respond to the July/August 2026 issue</title>
-      <link>https://www.scientificamerican.com/article/readers-respond-to-the-july-august-2026-issue/</link>
-      <description>Letters to the editors for the July/August 2026 issue of Scientific American</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Aaron Shattuck</dc:creator>
-      <author>Aaron Shattuck</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/readers-respond-to-the-july-august-2026-issue/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/c0fde1f0-5e4b-4054-9277-374fff1f3d20/saw1226_0127-Letters-IssueCover.jpg?m=1793584972.887"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/c0fde1f0-5e4b-4054-9277-374fff1f3d20/saw1226_0127-Letters-IssueCover.jpg?m=1793584972.887" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/c0fde1f0-5e4b-4054-9277-374fff1f3d20/saw1226_0127-Letters-IssueCover.jpg?m=1793584972.887" type="image/jpeg"/>
-    </item>
-
-    <item>
-      <title>Why Nvidia is betting on silicon photonics to scale AI</title>
-      <link>https://www.scientificamerican.com/article/why-nvidia-is-betting-on-silicon-photonics-to-scale-ai/</link>
-      <description>By moving optics right next to the chips that run those networks, Nvidia aims to ease one of AI&amp;rsquo;s central data bottlenecks&amp;mdash;and make itself even harder for the industry to do without</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Adam Rogers</dc:creator>
-      <author>Adam Rogers</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/why-nvidia-is-betting-on-silicon-photonics-to-scale-ai/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/34fde3a6-3621-48ab-920c-bf89549c985a/saw1226_0127Indu01.jpg?m=1793730128.139"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/34fde3a6-3621-48ab-920c-bf89549c985a/saw1226_0127Indu01.jpg?m=1793730128.139" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/34fde3a6-3621-48ab-920c-bf89549c985a/saw1226_0127Indu01.jpg?m=1793730128.139" type="image/jpeg"/>
-    </item>
-
-    <item>
-      <title>What’s the bare minimum workout for healthy aging?</title>
-      <link>https://www.scientificamerican.com/article/whats-the-bare-minimum-workout-for-healthy-aging/</link>
-      <description>The official target for physical activity is 150 minutes per week, but we actually get some payoff from far less</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Lori Youmshajekian</dc:creator>
-      <author>Lori Youmshajekian</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/whats-the-bare-minimum-workout-for-healthy-aging/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/43fb4e29-61e2-4c57-a399-83562750d18a/saw1226_0127SoH01.jpg?m=1794259528.774"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/43fb4e29-61e2-4c57-a399-83562750d18a/saw1226_0127SoH01.jpg?m=1794259528.774" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/43fb4e29-61e2-4c57-a399-83562750d18a/saw1226_0127SoH01.jpg?m=1794259528.774" type="image/jpeg"/>
-    </item>
-
-    <item>
-      <title>Poem: ‘LET x BE’</title>
-      <link>https://www.scientificamerican.com/article/poem-let-x-be/</link>
-      <description>Science in meter and verse</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Carol Hart</dc:creator>
-      <author>Carol Hart</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/poem-let-x-be/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/692919b5-7953-4d39-9dcd-724ce3be6763/saw1226_0127_Metr01.jpg?m=1794259570.187"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/692919b5-7953-4d39-9dcd-724ce3be6763/saw1226_0127_Metr01.jpg?m=1794259570.187" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/692919b5-7953-4d39-9dcd-724ce3be6763/saw1226_0127_Metr01.jpg?m=1794259570.187" type="image/jpeg"/>
-    </item>
-
-    <item>
-      <title>The backlash against screens in schools is escalating</title>
-      <link>https://www.scientificamerican.com/article/the-backlash-against-screens-in-schools-is-escalating/</link>
-      <description>School districts are banning AI, states are limiting educational technology in classrooms, and Meta will set new &amp;ldquo;school mode&amp;rdquo; restrictions&amp;mdash;here&amp;rsquo;s what to know</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
+      <title>The autism spectrum isn’t a sliding scale; 39 traits show the complexity</title>
+      <link>https://www.scientificamerican.com/article/the-autism-spectrum-isnt-a-sliding-scale-39-traits-show-the-complexity/</link>
+      <description>The autism spectrum is big, vibrant and complicated, a new graphic of 39 traits shows</description>
+      <pubDate>Wed, 02 Dec 2026 00:29:38 +0000</pubDate>
       <dc:creator>Allison Parshall</dc:creator>
       <author>Allison Parshall</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/the-backlash-against-screens-in-schools-is-escalating/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/1155309a-1804-4546-ad89-8d8714ed8317/Kids-on-laptops-in-school.jpg?m=1787939973.429"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/1155309a-1804-4546-ad89-8d8714ed8317/Kids-on-laptops-in-school.jpg?m=1787939973.429" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/1155309a-1804-4546-ad89-8d8714ed8317/Kids-on-laptops-in-school.jpg?m=1787939973.429" type="image/jpeg"/>
+      <guid isPermaLink="true">https://www.scientificamerican.com/article/the-autism-spectrum-isnt-a-sliding-scale-39-traits-show-the-complexity/</guid>
+      <media:thumbnail url="https://static.scientificamerican.com/dam/m/8f40c156929c883/original/saw0426Gsci31_leadImage.png?m=1773170529.425"/>
+      <media:content url="https://static.scientificamerican.com/dam/m/8f40c156929c883/original/saw0426Gsci31_leadImage.png?m=1773170529.425" medium="image"/>
+      <enclosure url="https://static.scientificamerican.com/dam/m/8f40c156929c883/original/saw0426Gsci31_leadImage.png?m=1773170529.425" type="image/jpeg"/>
     </item>
 
     <item>
-      <title>Science Crossword: Not-so-introductory calculus</title>
-      <link>https://www.scientificamerican.com/article/science-crossword-not-so-introductory-calculus/</link>
-      <description>Play this crossword inspired by the December 2026/January 2027 issue of Scientific American</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Aimee Lucido</dc:creator>
-      <author>Aimee Lucido</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/science-crossword-not-so-introductory-calculus/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/m/170d5c1b1809219e/original/GAMES-ICONS-all.jpg?m=1726666171.078"/>
-      <media:content url="https://static.scientificamerican.com/dam/m/170d5c1b1809219e/original/GAMES-ICONS-all.jpg?m=1726666171.078" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/m/170d5c1b1809219e/original/GAMES-ICONS-all.jpg?m=1726666171.078" type="image/jpeg"/>
+      <title>A 100-year-old theory might explain what’s wrong with quantum mechanics</title>
+      <link>https://www.scientificamerican.com/article/a-100-year-old-theory-might-explain-whats-wrong-with-quantum-mechanics/</link>
+      <description>One physicist is on a mission to get scientists to look into Louis de Broglie&amp;rsquo;s pilot wave theory</description>
+      <pubDate>Wed, 02 Dec 2026 00:29:38 +0000</pubDate>
+      <dc:creator>Tim Folger</dc:creator>
+      <author>Tim Folger</author>
+      <guid isPermaLink="true">https://www.scientificamerican.com/article/a-100-year-old-theory-might-explain-whats-wrong-with-quantum-mechanics/</guid>
+      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/bc6a2ece-77f3-48b0-8309-8e375726a273/sa0626QA01.jpg?m=1778612250.899"/>
+      <media:content url="https://static.scientificamerican.com/dam/asset/bc6a2ece-77f3-48b0-8309-8e375726a273/sa0626QA01.jpg?m=1778612250.899" medium="image"/>
+      <enclosure url="https://static.scientificamerican.com/dam/asset/bc6a2ece-77f3-48b0-8309-8e375726a273/sa0626QA01.jpg?m=1778612250.899" type="image/jpeg"/>
     </item>
 
     <item>
-      <title>Why the Pentagon is hunting for gallium in a mountain of red mud</title>
-      <link>https://www.scientificamerican.com/article/why-the-pentagon-is-hunting-for-gallium-in-a-mountain-of-red-mud/</link>
-      <description>The critical mineral gallium is vital to the U.S. military&amp;rsquo;s radar and missile seekers. Now researchers are figuring out how to recover it from a pile of industrial waste</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Sarah Scoles</dc:creator>
-      <author>Sarah Scoles</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/why-the-pentagon-is-hunting-for-gallium-in-a-mountain-of-red-mud/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/f5843046-fd76-4b92-909c-4ad553a69fce/saw1226_0127SoW01.jpg?m=1794259624.828"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/f5843046-fd76-4b92-909c-4ad553a69fce/saw1226_0127SoW01.jpg?m=1794259624.828" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/f5843046-fd76-4b92-909c-4ad553a69fce/saw1226_0127SoW01.jpg?m=1794259624.828" type="image/jpeg"/>
+      <title>Moving to a walkable city can add 1,100 steps to your day</title>
+      <link>https://www.scientificamerican.com/article/moving-to-a-walkable-city-can-add-1-100-steps-to-your-day/</link>
+      <description>Researchers found that walkable city design&amp;mdash;not personal motivation&amp;mdash;was the key factor behind people taking 1,100 more steps per day</description>
+      <pubDate>Wed, 02 Dec 2026 00:29:38 +0000</pubDate>
+      <dc:creator>Eve Lu</dc:creator>
+      <author>Eve Lu</author>
+      <guid isPermaLink="true">https://www.scientificamerican.com/article/moving-to-a-walkable-city-can-add-1-100-steps-to-your-day/</guid>
+      <media:thumbnail url="https://static.scientificamerican.com/dam/m/880c07745ddad59b/original/saw0326Gsci_lead.jpg?m=1770737402.823"/>
+      <media:content url="https://static.scientificamerican.com/dam/m/880c07745ddad59b/original/saw0326Gsci_lead.jpg?m=1770737402.823" medium="image"/>
+      <enclosure url="https://static.scientificamerican.com/dam/m/880c07745ddad59b/original/saw0326Gsci_lead.jpg?m=1770737402.823" type="image/jpeg"/>
     </item>
 
     <item>
-      <title>OpenAI cracks the hidden math that keeps your texts from turning to gibberish</title>
-      <link>https://www.scientificamerican.com/article/openai-cracks-the-hidden-math-that-keeps-your-texts-from-turning-to-gibberish/</link>
-      <description>The surprising real-world applications of high-dimensional sphere packing and the 48-year-old barrier that OpenAI just broke</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Jack Murtagh</dc:creator>
-      <author>Jack Murtagh</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/openai-cracks-the-hidden-math-that-keeps-your-texts-from-turning-to-gibberish/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/c98f3595-ea21-4621-ab38-421784a5c8b9/sphere-packing_graphic_leadImage.png?m=1789565934.3"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/c98f3595-ea21-4621-ab38-421784a5c8b9/sphere-packing_graphic_leadImage.png?m=1789565934.3" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/c98f3595-ea21-4621-ab38-421784a5c8b9/sphere-packing_graphic_leadImage.png?m=1789565934.3" type="image/jpeg"/>
+      <title>Mathematicians created an ‘impossible’ shape that shouldn’t exist</title>
+      <link>https://www.scientificamerican.com/article/mathematicians-created-an-impossible-shape-that-shouldnt-exist/</link>
+      <description>Scientists have designed a new kind of paradoxical shape</description>
+      <pubDate>Wed, 02 Dec 2026 00:29:38 +0000</pubDate>
+      <dc:creator>Clara Moskowitz</dc:creator>
+      <author>Clara Moskowitz</author>
+      <guid isPermaLink="true">https://www.scientificamerican.com/article/mathematicians-created-an-impossible-shape-that-shouldnt-exist/</guid>
+      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/9154a2f9-6235-4969-93e8-9cc557d62582/saw0526Gsci_lead.jpg?m=1775571245.363"/>
+      <media:content url="https://static.scientificamerican.com/dam/asset/9154a2f9-6235-4969-93e8-9cc557d62582/saw0526Gsci_lead.jpg?m=1775571245.363" medium="image"/>
+      <enclosure url="https://static.scientificamerican.com/dam/asset/9154a2f9-6235-4969-93e8-9cc557d62582/saw0526Gsci_lead.jpg?m=1775571245.363" type="image/jpeg"/>
     </item>
 
     <item>
-      <title>2026 could be the turning point on climate action, Al Gore says</title>
-      <link>https://www.scientificamerican.com/article/2026-could-be-the-turning-point-on-climate-action-al-gore-says/</link>
-      <description>The former vice president thinks this year is when we&amp;rsquo;ll get serious about climate change</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Andrea Thompson</dc:creator>
-      <author>Andrea Thompson</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/2026-could-be-the-turning-point-on-climate-action-al-gore-says/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/3a73dd72-f720-469e-b21b-d92e6fafacab/saw1226_0127QA01.jpg?m=1794255875.89"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/3a73dd72-f720-469e-b21b-d92e6fafacab/saw1226_0127QA01.jpg?m=1794255875.89" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/3a73dd72-f720-469e-b21b-d92e6fafacab/saw1226_0127QA01.jpg?m=1794255875.89" type="image/jpeg"/>
+      <title>How a 99-year-old mathematician unraveled a century-old braid mystery</title>
+      <link>https://www.scientificamerican.com/article/how-a-99-year-old-mathematician-unraveled-a-century-old-braid-mystery/</link>
+      <description>Joan Birman popularized the Burau representation problem decades ago. Now she and two colleagues have a proof that reveals brand new insights into the geometry of braids</description>
+      <pubDate>Wed, 02 Dec 2026 00:29:38 +0000</pubDate>
+      <dc:creator>Lyndie Chiou</dc:creator>
+      <author>Lyndie Chiou</author>
+      <guid isPermaLink="true">https://www.scientificamerican.com/article/how-a-99-year-old-mathematician-unraveled-a-century-old-braid-mystery/</guid>
+      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/a1b2e4dd-6ce1-4e23-b1ca-e3d7abccd070/GettyImages-2263940473-cropped.jpeg?m=1785769846.581"/>
+      <media:content url="https://static.scientificamerican.com/dam/asset/a1b2e4dd-6ce1-4e23-b1ca-e3d7abccd070/GettyImages-2263940473-cropped.jpeg?m=1785769846.581" medium="image"/>
+      <enclosure url="https://static.scientificamerican.com/dam/asset/a1b2e4dd-6ce1-4e23-b1ca-e3d7abccd070/GettyImages-2263940473-cropped.jpeg?m=1785769846.581" type="image/jpeg"/>
     </item>
 
     <item>
-      <title>This star has the strangest sky in the galaxy</title>
-      <link>https://www.scientificamerican.com/article/this-star-has-the-strangest-sky-in-the-galaxy/</link>
-      <description>The newfound star S301 orbits the Milky Way&amp;rsquo;s supermassive black hole so closely that its view of the heavens gets twisted</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Phil Plait</dc:creator>
-      <author>Phil Plait</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/this-star-has-the-strangest-sky-in-the-galaxy/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/0585d1b3-a911-475a-91d9-60223a30fbcc/saw1226_0127Univ01.jpg?m=1794259707.874"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/0585d1b3-a911-475a-91d9-60223a30fbcc/saw1226_0127Univ01.jpg?m=1794259707.874" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/0585d1b3-a911-475a-91d9-60223a30fbcc/saw1226_0127Univ01.jpg?m=1794259707.874" type="image/jpeg"/>
-    </item>
-
-    <item>
-      <title>How do heat pumps work? An illustrated guide</title>
-      <link>https://www.scientificamerican.com/article/how-do-heat-pumps-work-an-illustrated-guide/</link>
-      <description>These alternatives to traditional heating methods are rapidly growing in popularity</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Mary Randolph</dc:creator>
-      <author>Mary Randolph</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/how-do-heat-pumps-work-an-illustrated-guide/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/eb62e51f-77f2-478f-bd88-ae6301d715b1/saw1226_0127Gsci_lead.png?m=1794257545.057"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/eb62e51f-77f2-478f-bd88-ae6301d715b1/saw1226_0127Gsci_lead.png?m=1794257545.057" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/eb62e51f-77f2-478f-bd88-ae6301d715b1/saw1226_0127Gsci_lead.png?m=1794257545.057" type="image/jpeg"/>
-    </item>
-
-    <item>
-      <title>December 2026: Science history from 50, 100 and 150 years ago</title>
-      <link>https://www.scientificamerican.com/article/december-2026-science-history-from-50-100-and-150-years-ago/</link>
-      <description>In 1926 we probed whether over-exercise, cold baths, loss of sleep, kind of underwear or constipation might cause colds</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Andrea Thompson</dc:creator>
-      <author>Andrea Thompson</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/december-2026-science-history-from-50-100-and-150-years-ago/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/3ed5b6c2-39a4-4186-ad2c-d64f8bb8c418/saw1226_0127Hist01.jpg?m=1794256784.064"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/3ed5b6c2-39a4-4186-ad2c-d64f8bb8c418/saw1226_0127Hist01.jpg?m=1794256784.064" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/3ed5b6c2-39a4-4186-ad2c-d64f8bb8c418/saw1226_0127Hist01.jpg?m=1794256784.064" type="image/jpeg"/>
-    </item>
-
-    <item>
-      <title>AI has finally come for math—mathematicians might never recover</title>
-      <link>https://www.scientificamerican.com/article/mathematicians-confront-the-ai-apocalypse/</link>
-      <description>What happens when machines surpass the most brilliant human minds? Mathematicians are finding out</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
+      <title>As AI keeps improving, mathematicians struggle to foretell their own future</title>
+      <link>https://www.scientificamerican.com/article/as-ai-keeps-improving-mathematicians-struggle-to-foretell-their-own-future/</link>
+      <description>First Proof is an effort to see whether LLMs can contribute meaningfully to pure mathematics research. The dust has settled on round one, and the results are surprising</description>
+      <pubDate>Wed, 02 Dec 2026 00:29:38 +0000</pubDate>
       <dc:creator>Joseph Howlett</dc:creator>
       <author>Joseph Howlett</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/mathematicians-confront-the-ai-apocalypse/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/c3f3f4d8-0ca3-4b92-bb55-2d76fa7ad19a/saw0926-lead.jpg?m=1793730885.901"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/c3f3f4d8-0ca3-4b92-bb55-2d76fa7ad19a/saw0926-lead.jpg?m=1793730885.901" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/c3f3f4d8-0ca3-4b92-bb55-2d76fa7ad19a/saw0926-lead.jpg?m=1793730885.901" type="image/jpeg"/>
+      <guid isPermaLink="true">https://www.scientificamerican.com/article/as-ai-keeps-improving-mathematicians-struggle-to-foretell-their-own-future/</guid>
+      <media:thumbnail url="https://static.scientificamerican.com/dam/m/506b8229d02cc39d/original/infinite-library.jpg?m=1773676372.403"/>
+      <media:content url="https://static.scientificamerican.com/dam/m/506b8229d02cc39d/original/infinite-library.jpg?m=1773676372.403" medium="image"/>
+      <enclosure url="https://static.scientificamerican.com/dam/m/506b8229d02cc39d/original/infinite-library.jpg?m=1773676372.403" type="image/jpeg"/>
     </item>
 
     <item>
-      <title>No one knows how the Grand Canyon formed</title>
-      <link>https://www.scientificamerican.com/article/no-one-knows-how-the-grand-canyon-formed/</link>
-      <description>After six million years, the Grand Canyon is finally giving up its secrets</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Stephanie Pappas</dc:creator>
-      <author>Stephanie Pappas</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/no-one-knows-how-the-grand-canyon-formed/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/ce250166-e6d1-41ff-b505-9224fecfa630/saw1226_0127Papp01.jpg?m=1793733559.565"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/ce250166-e6d1-41ff-b505-9224fecfa630/saw1226_0127Papp01.jpg?m=1793733559.565" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/ce250166-e6d1-41ff-b505-9224fecfa630/saw1226_0127Papp01.jpg?m=1793733559.565" type="image/jpeg"/>
+      <title>These orcas are on the brink—and so is the science that could save them</title>
+      <link>https://www.scientificamerican.com/article/these-orcas-are-on-the-brink-and-so-is-the-science-that-could-save-them/</link>
+      <description>Inside the desperate rush to save the southern resident killer whales</description>
+      <pubDate>Wed, 02 Dec 2026 00:29:38 +0000</pubDate>
+      <dc:creator>Kelso Harper</dc:creator>
+      <author>Kelso Harper</author>
+      <guid isPermaLink="true">https://www.scientificamerican.com/article/these-orcas-are-on-the-brink-and-so-is-the-science-that-could-save-them/</guid>
+      <media:thumbnail url="https://static.scientificamerican.com/dam/m/25947c1d2533e788/original/saw0126Harp01.jpg?m=1764877326.568"/>
+      <media:content url="https://static.scientificamerican.com/dam/m/25947c1d2533e788/original/saw0126Harp01.jpg?m=1764877326.568" medium="image"/>
+      <enclosure url="https://static.scientificamerican.com/dam/m/25947c1d2533e788/original/saw0126Harp01.jpg?m=1764877326.568" type="image/jpeg"/>
     </item>
 
     <item>
-      <title>Colon cancer in young people might have a distinct and dangerous biology</title>
-      <link>https://www.scientificamerican.com/article/colon-cancer-in-young-people-might-have-a-distinct-and-dangerous-biology/</link>
-      <description>Colorectal cancer is the deadliest cancer among people under age 50, and no one is quite sure why</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Lauren J. Young</dc:creator>
-      <author>Lauren J. Young</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/colon-cancer-in-young-people-might-have-a-distinct-and-dangerous-biology/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/e6fa7460-d569-4702-b57e-5a6367e2228e/saw1226_0127_Youn01.jpg?m=1793995879.589"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/e6fa7460-d569-4702-b57e-5a6367e2228e/saw1226_0127_Youn01.jpg?m=1793995879.589" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/e6fa7460-d569-4702-b57e-5a6367e2228e/saw1226_0127_Youn01.jpg?m=1793995879.589" type="image/jpeg"/>
+      <title>America’s compact between science and politics is broken</title>
+      <link>https://www.scientificamerican.com/article/americas-compact-between-science-and-politics-is-broken/</link>
+      <description>How did we get here?</description>
+      <pubDate>Wed, 02 Dec 2026 00:29:38 +0000</pubDate>
+      <dc:creator>Adam Rogers</dc:creator>
+      <author>Adam Rogers</author>
+      <guid isPermaLink="true">https://www.scientificamerican.com/article/americas-compact-between-science-and-politics-is-broken/</guid>
+      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/14de7018-3a11-43b8-8392-6e83ccd5b0a3/saw070826Roge01.jpg?m=1779983432.668"/>
+      <media:content url="https://static.scientificamerican.com/dam/asset/14de7018-3a11-43b8-8392-6e83ccd5b0a3/saw070826Roge01.jpg?m=1779983432.668" medium="image"/>
+      <enclosure url="https://static.scientificamerican.com/dam/asset/14de7018-3a11-43b8-8392-6e83ccd5b0a3/saw070826Roge01.jpg?m=1779983432.668" type="image/jpeg"/>
     </item>
 
     <item>
-      <title>Why time runs faster on mountains, and how optical clocks could map Earth</title>
-      <link>https://www.scientificamerican.com/article/why-time-runs-faster-on-mountains-and-how-optical-clocks-could-map-earth/</link>
-      <description>On Colorado&amp;rsquo;s Mount Blue Sky, NIST researchers are testing whether ultraprecise optical clocks can maintain their accuracy outside the lab&amp;mdash;and someday offer a new way to measure Earth</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Adam Bluestein</dc:creator>
-      <author>Adam Bluestein</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/why-time-runs-faster-on-mountains-and-how-optical-clocks-could-map-earth/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/719c5c1e-e8d7-4dfb-b259-e21f7ea13fe4/saw1226_0127Blue01.jpg?m=1793996760.318"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/719c5c1e-e8d7-4dfb-b259-e21f7ea13fe4/saw1226_0127Blue01.jpg?m=1793996760.318" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/719c5c1e-e8d7-4dfb-b259-e21f7ea13fe4/saw1226_0127Blue01.jpg?m=1793996760.318" type="image/jpeg"/>
+      <title>New evidence links heart disease to inflammation—and drugs can stop it</title>
+      <link>https://www.scientificamerican.com/article/new-evidence-links-heart-disease-to-inflammation-and-drugs-can-stop-it/</link>
+      <description>Immune system overreactions may be the true culprit of cardiac illness&amp;mdash;and lifesaving drugs can calm them down</description>
+      <pubDate>Wed, 02 Dec 2026 00:29:38 +0000</pubDate>
+      <dc:creator>Melinda Wenner Moyer</dc:creator>
+      <author>Melinda Wenner Moyer</author>
+      <guid isPermaLink="true">https://www.scientificamerican.com/article/new-evidence-links-heart-disease-to-inflammation-and-drugs-can-stop-it/</guid>
+      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/9a38dd88-eecb-46e9-b595-aa66ab69b5a4/saw0526Moye01.jpg?m=1775229145.05"/>
+      <media:content url="https://static.scientificamerican.com/dam/asset/9a38dd88-eecb-46e9-b595-aa66ab69b5a4/saw0526Moye01.jpg?m=1775229145.05" medium="image"/>
+      <enclosure url="https://static.scientificamerican.com/dam/asset/9a38dd88-eecb-46e9-b595-aa66ab69b5a4/saw0526Moye01.jpg?m=1775229145.05" type="image/jpeg"/>
     </item>
 
     <item>
-      <title>The double standard that explains the complex psychology of cover-ups</title>
-      <link>https://www.scientificamerican.com/article/the-double-standard-that-explains-the-complex-psychology-of-cover-ups/</link>
-      <description>Why humans are programmed to conceal one another&amp;rsquo;s crimes</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Elizabeth Svoboda</dc:creator>
-      <author>Elizabeth Svoboda</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/the-double-standard-that-explains-the-complex-psychology-of-cover-ups/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/31008a03-e464-4647-a3df-68ea5dfc4614/saw1226_0127Svob01.jpg?m=1793998692.649"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/31008a03-e464-4647-a3df-68ea5dfc4614/saw1226_0127Svob01.jpg?m=1793998692.649" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/31008a03-e464-4647-a3df-68ea5dfc4614/saw1226_0127Svob01.jpg?m=1793998692.649" type="image/jpeg"/>
+      <title>What is consciousness? Science faces its hardest problem yet</title>
+      <link>https://www.scientificamerican.com/article/what-is-consciousness-science-faces-its-hardest-problem-yet/</link>
+      <description>Will brain science deliver answers about consciousness or hit another wall?</description>
+      <pubDate>Wed, 02 Dec 2026 00:29:38 +0000</pubDate>
+      <dc:creator>Allison Parshall</dc:creator>
+      <author>Allison Parshall</author>
+      <guid isPermaLink="true">https://www.scientificamerican.com/article/what-is-consciousness-science-faces-its-hardest-problem-yet/</guid>
+      <media:thumbnail url="https://static.scientificamerican.com/dam/m/7283d0106ed1b200/original/saw0226Pars01.jpg?m=1766504146.409"/>
+      <media:content url="https://static.scientificamerican.com/dam/m/7283d0106ed1b200/original/saw0226Pars01.jpg?m=1766504146.409" medium="image"/>
+      <enclosure url="https://static.scientificamerican.com/dam/m/7283d0106ed1b200/original/saw0226Pars01.jpg?m=1766504146.409" type="image/jpeg"/>
     </item>
 
     <item>
-      <title>What a cataclysmic volcanic eruption could teach us about solar geoengineering</title>
-      <link>https://www.scientificamerican.com/article/what-a-cataclysmic-volcanic-eruption-could-teach-us-about-solar-geoengineering/</link>
-      <description>Researchers studying solar geoengineering are already building drones to fly into its plume</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Gloria Dickie</dc:creator>
-      <author>Gloria Dickie</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/what-a-cataclysmic-volcanic-eruption-could-teach-us-about-solar-geoengineering/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/a3577a66-58b9-4dd7-b1d1-bc3f28c19c36/saw1226_0127Dick01.jpg?m=1794000785.005"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/a3577a66-58b9-4dd7-b1d1-bc3f28c19c36/saw1226_0127Dick01.jpg?m=1794000785.005" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/a3577a66-58b9-4dd7-b1d1-bc3f28c19c36/saw1226_0127Dick01.jpg?m=1794000785.005" type="image/jpeg"/>
+      <title>Your guide to 29 wildly different theories of consciousness</title>
+      <link>https://www.scientificamerican.com/article/your-guide-to-29-wildly-different-theories-of-consciousness/</link>
+      <description>The many, many ways researchers hope to solve the toughest mystery in science</description>
+      <pubDate>Wed, 02 Dec 2026 00:29:38 +0000</pubDate>
+      <dc:creator>Allison Parshall</dc:creator>
+      <author>Allison Parshall</author>
+      <guid isPermaLink="true">https://www.scientificamerican.com/article/your-guide-to-29-wildly-different-theories-of-consciousness/</guid>
+      <media:thumbnail url="https://static.scientificamerican.com/dam/m/1786c235c24add01/original/saw0226Pars02.jpg?m=1767811508.893"/>
+      <media:content url="https://static.scientificamerican.com/dam/m/1786c235c24add01/original/saw0226Pars02.jpg?m=1767811508.893" medium="image"/>
+      <enclosure url="https://static.scientificamerican.com/dam/m/1786c235c24add01/original/saw0226Pars02.jpg?m=1767811508.893" type="image/jpeg"/>
     </item>
 
     <item>
-      <title>A 52,000-year-old runaway star was a long-standing cosmic cold case. Now scientists think they’ve cracked it</title>
-      <link>https://www.scientificamerican.com/article/a-52-000-year-old-runaway-star-was-a-long-standing-cosmic-cold-case-now-scientists-think-theyve-cracked-it/</link>
-      <description>A stubborn stellar mystery is finally solved</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Simon Portegies Zwart</dc:creator>
-      <author>Simon Portegies Zwart</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/a-52-000-year-old-runaway-star-was-a-long-standing-cosmic-cold-case-now-scientists-think-theyve-cracked-it/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/d0670ec2-49da-449b-8608-23f4af301c78/saw1226_0127_Zwar01a.jpg?m=1794002194.727"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/d0670ec2-49da-449b-8608-23f4af301c78/saw1226_0127_Zwar01a.jpg?m=1794002194.727" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/d0670ec2-49da-449b-8608-23f4af301c78/saw1226_0127_Zwar01a.jpg?m=1794002194.727" type="image/jpeg"/>
+      <title>What really happened on Easter Island?</title>
+      <link>https://www.scientificamerican.com/article/what-really-happened-on-easter-island/</link>
+      <description>For decades, an influential theory blamed the Rapanui for their own downfall&amp;mdash;a story made famous by Jared Diamond&amp;rsquo;s book Collapse. New evidence tells a different tale</description>
+      <pubDate>Wed, 02 Dec 2026 00:29:38 +0000</pubDate>
+      <dc:creator>Michael Marshall</dc:creator>
+      <author>Michael Marshall</author>
+      <guid isPermaLink="true">https://www.scientificamerican.com/article/what-really-happened-on-easter-island/</guid>
+      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/c822fc1e-dd29-479a-adfd-233fd8ae32d7/saw0926Mars01.jpg?m=1786398574.131"/>
+      <media:content url="https://static.scientificamerican.com/dam/asset/c822fc1e-dd29-479a-adfd-233fd8ae32d7/saw0926Mars01.jpg?m=1786398574.131" medium="image"/>
+      <enclosure url="https://static.scientificamerican.com/dam/asset/c822fc1e-dd29-479a-adfd-233fd8ae32d7/saw0926Mars01.jpg?m=1786398574.131" type="image/jpeg"/>
     </item>
 
     <item>
-      <title>What animals reveal about the origins of music</title>
-      <link>https://www.scientificamerican.com/article/what-animals-reveal-about-the-origins-of-music/</link>
-      <description>Sea lions and cockatoos, among other creatures, reveal surprising clues about the evolution of music</description>
-      <pubDate>Mon, 30 Nov 2026 17:29:39 +0000</pubDate>
-      <dc:creator>Daisy Yuhas</dc:creator>
-      <author>Daisy Yuhas</author>
-      <guid isPermaLink="true">https://www.scientificamerican.com/article/what-animals-reveal-about-the-origins-of-music/</guid>
-      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/ea560cee-c0bd-4717-9f92-ef97cb279d33/saw1226_0127Yuha01.jpg?m=1794003602.524"/>
-      <media:content url="https://static.scientificamerican.com/dam/asset/ea560cee-c0bd-4717-9f92-ef97cb279d33/saw1226_0127Yuha01.jpg?m=1794003602.524" medium="image"/>
-      <enclosure url="https://static.scientificamerican.com/dam/asset/ea560cee-c0bd-4717-9f92-ef97cb279d33/saw1226_0127Yuha01.jpg?m=1794003602.524" type="image/jpeg"/>
+      <title>What are JWST’s Little Red Dots? Astronomers may finally have an answer</title>
+      <link>https://www.scientificamerican.com/article/what-are-jwsts-little-red-dots-astronomers-may-finally-have-an-answer/</link>
+      <description>Astronomers are racing to understand mysterious ancient objects that pepper James Webb Space Telescope images</description>
+      <pubDate>Wed, 02 Dec 2026 00:29:38 +0000</pubDate>
+      <dc:creator>Rebecca Boyle</dc:creator>
+      <author>Rebecca Boyle</author>
+      <guid isPermaLink="true">https://www.scientificamerican.com/article/what-are-jwsts-little-red-dots-astronomers-may-finally-have-an-answer/</guid>
+      <media:thumbnail url="https://static.scientificamerican.com/dam/m/5ccccd4de88e3b9e/original/saw0326Boyl01.jpg?m=1769799658.827"/>
+      <media:content url="https://static.scientificamerican.com/dam/m/5ccccd4de88e3b9e/original/saw0326Boyl01.jpg?m=1769799658.827" medium="image"/>
+      <enclosure url="https://static.scientificamerican.com/dam/m/5ccccd4de88e3b9e/original/saw0326Boyl01.jpg?m=1769799658.827" type="image/jpeg"/>
+    </item>
+
+    <item>
+      <title>New high‑resolution map transforms what we know about Roman roads and the Roman Empire</title>
+      <link>https://www.scientificamerican.com/article/new-high-resolution-map-transforms-what-we-know-about-roman-roads-and-the-roman-empire/</link>
+      <description>A massive digitization project has nearly doubled the known extent of the first continent-scale road network</description>
+      <pubDate>Wed, 02 Dec 2026 00:29:38 +0000</pubDate>
+      <dc:creator>Tom Brughmans</dc:creator>
+      <author>Tom Brughmans</author>
+      <guid isPermaLink="true">https://www.scientificamerican.com/article/new-high-resolution-map-transforms-what-we-know-about-roman-roads-and-the-roman-empire/</guid>
+      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/bcce9619-01d3-4048-83c9-41a63d7554bb/sa0626Brug01.jpg?m=1778851821.765"/>
+      <media:content url="https://static.scientificamerican.com/dam/asset/bcce9619-01d3-4048-83c9-41a63d7554bb/sa0626Brug01.jpg?m=1778851821.765" medium="image"/>
+      <enclosure url="https://static.scientificamerican.com/dam/asset/bcce9619-01d3-4048-83c9-41a63d7554bb/sa0626Brug01.jpg?m=1778851821.765" type="image/jpeg"/>
+    </item>
+
+    <item>
+      <title>An asteroid extinguished all the dinosaurs except for birds. Here’s why</title>
+      <link>https://www.scientificamerican.com/article/an-asteroid-extinguished-all-the-dinosaurs-except-for-birds-heres-why/</link>
+      <description>Scientists finally understand why birds were the only dinosaurs to pull through the end-Cretaceous mass extinction</description>
+      <pubDate>Wed, 02 Dec 2026 00:29:38 +0000</pubDate>
+      <dc:creator>Steve Brusatte</dc:creator>
+      <author>Steve Brusatte</author>
+      <guid isPermaLink="true">https://www.scientificamerican.com/article/an-asteroid-extinguished-all-the-dinosaurs-except-for-birds-heres-why/</guid>
+      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/fb58181b-7d8d-4cc7-821d-89b5356d6b19/sa0526Brus01.jpg?m=1775828670.375"/>
+      <media:content url="https://static.scientificamerican.com/dam/asset/fb58181b-7d8d-4cc7-821d-89b5356d6b19/sa0526Brus01.jpg?m=1775828670.375" medium="image"/>
+      <enclosure url="https://static.scientificamerican.com/dam/asset/fb58181b-7d8d-4cc7-821d-89b5356d6b19/sa0526Brus01.jpg?m=1775828670.375" type="image/jpeg"/>
+    </item>
+
+    <item>
+      <title>Life’s evil twins—mirror cells—could doom Earth if scientists don’t stop them</title>
+      <link>https://www.scientificamerican.com/article/lifes-evil-twins-mirror-cells-could-doom-earth-if-scientists-dont-stop-them/</link>
+      <description>Researchers are closer to making &amp;ldquo;reversed&amp;rdquo; cells that may wipe us off the planet</description>
+      <pubDate>Wed, 02 Dec 2026 00:29:38 +0000</pubDate>
+      <dc:creator>Vaughn S. Cooper</dc:creator>
+      <author>Vaughn S. Cooper</author>
+      <guid isPermaLink="true">https://www.scientificamerican.com/article/lifes-evil-twins-mirror-cells-could-doom-earth-if-scientists-dont-stop-them/</guid>
+      <media:thumbnail url="https://static.scientificamerican.com/dam/m/ea923a5a0c018e/original/sa0226Coop01.jpg?m=1767812478.748"/>
+      <media:content url="https://static.scientificamerican.com/dam/m/ea923a5a0c018e/original/sa0226Coop01.jpg?m=1767812478.748" medium="image"/>
+      <enclosure url="https://static.scientificamerican.com/dam/m/ea923a5a0c018e/original/sa0226Coop01.jpg?m=1767812478.748" type="image/jpeg"/>
+    </item>
+
+    <item>
+      <title>Interoception is our sixth sense, and it may be key to mental health</title>
+      <link>https://www.scientificamerican.com/article/interoception-is-our-sixth-sense-and-it-may-be-key-to-mental-health/</link>
+      <description>Disruptions in interoception may underlie anxiety, eating disorders, and other mental health ailments</description>
+      <pubDate>Wed, 02 Dec 2026 00:29:38 +0000</pubDate>
+      <dc:creator>Diana Kwon</dc:creator>
+      <author>Diana Kwon</author>
+      <guid isPermaLink="true">https://www.scientificamerican.com/article/interoception-is-our-sixth-sense-and-it-may-be-key-to-mental-health/</guid>
+      <media:thumbnail url="https://static.scientificamerican.com/dam/m/5f5aa8a950387356/original/saw0126Kwon01.jpg?m=1764955552.057"/>
+      <media:content url="https://static.scientificamerican.com/dam/m/5f5aa8a950387356/original/saw0126Kwon01.jpg?m=1764955552.057" medium="image"/>
+      <enclosure url="https://static.scientificamerican.com/dam/m/5f5aa8a950387356/original/saw0126Kwon01.jpg?m=1764955552.057" type="image/jpeg"/>
+    </item>
+
+    <item>
+      <title>The Riemann hypothesis is a million-dollar math problem hardly anyone is trying to solve</title>
+      <link>https://www.scientificamerican.com/article/the-riemann-hypothesis-is-a-million-dollar-math-problem-hardly-anyone-is-trying-to-solve/</link>
+      <description>The intimidating legacy of the scariest problem in mathematics</description>
+      <pubDate>Wed, 02 Dec 2026 00:29:38 +0000</pubDate>
+      <dc:creator>Joseph Howlett</dc:creator>
+      <author>Joseph Howlett</author>
+      <guid isPermaLink="true">https://www.scientificamerican.com/article/the-riemann-hypothesis-is-a-million-dollar-math-problem-hardly-anyone-is-trying-to-solve/</guid>
+      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/dd87f80c-b435-4a75-8e89-385895e4b0e9/saw0626Howl01.jpg?m=1778511875.695"/>
+      <media:content url="https://static.scientificamerican.com/dam/asset/dd87f80c-b435-4a75-8e89-385895e4b0e9/saw0626Howl01.jpg?m=1778511875.695" medium="image"/>
+      <enclosure url="https://static.scientificamerican.com/dam/asset/dd87f80c-b435-4a75-8e89-385895e4b0e9/saw0626Howl01.jpg?m=1778511875.695" type="image/jpeg"/>
+    </item>
+
+    <item>
+      <title>What came before the big bang?</title>
+      <link>https://www.scientificamerican.com/article/what-came-before-the-big-bang-cosmology/</link>
+      <description>Physicists cannot access anything that existed before the start of time and space, but they have theories</description>
+      <pubDate>Wed, 02 Dec 2026 00:29:38 +0000</pubDate>
+      <dc:creator>Sarah Scoles</dc:creator>
+      <author>Sarah Scoles</author>
+      <guid isPermaLink="true">https://www.scientificamerican.com/article/what-came-before-the-big-bang-cosmology/</guid>
+      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/b6fcd01e-de88-4411-9e86-252763eef7ee/saw1026Scol2_01.jpg?m=1788449848.421"/>
+      <media:content url="https://static.scientificamerican.com/dam/asset/b6fcd01e-de88-4411-9e86-252763eef7ee/saw1026Scol2_01.jpg?m=1788449848.421" medium="image"/>
+      <enclosure url="https://static.scientificamerican.com/dam/asset/b6fcd01e-de88-4411-9e86-252763eef7ee/saw1026Scol2_01.jpg?m=1788449848.421" type="image/jpeg"/>
+    </item>
+
+    <item>
+      <title>NASA’s Artemis II mission launched four astronauts to the moon</title>
+      <link>https://www.scientificamerican.com/article/nasas-artemis-ii-mission-launches-four-astronauts-to-the-moon/</link>
+      <description>A daring 10-day voyage took four astronauts on a loop around the moon and set the stage for future forays to the lunar surface</description>
+      <pubDate>Wed, 02 Dec 2026 00:29:38 +0000</pubDate>
+      <dc:creator>Nadia Drake</dc:creator>
+      <author>Nadia Drake</author>
+      <guid isPermaLink="true">https://www.scientificamerican.com/article/nasas-artemis-ii-mission-launches-four-astronauts-to-the-moon/</guid>
+      <media:thumbnail url="https://static.scientificamerican.com/dam/asset/3d6293f2-2103-4070-8fa9-761240fe2747/sa0626Arte01.jpg?m=1778524379.97"/>
+      <media:content url="https://static.scientificamerican.com/dam/asset/3d6293f2-2103-4070-8fa9-761240fe2747/sa0626Arte01.jpg?m=1778524379.97" medium="image"/>
+      <enclosure url="https://static.scientificamerican.com/dam/asset/3d6293f2-2103-4070-8fa9-761240fe2747/sa0626Arte01.jpg?m=1778524379.97" type="image/jpeg"/>
     </item>
 
   </channel>
